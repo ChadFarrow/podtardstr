@@ -107,8 +107,8 @@ interface PodcastIndexResponse<T> {
 
 // API credentials from environment variables or fallback to demo credentials
 // Note: Fallback credentials are public demo keys from Podcast Index documentation
-// const API_KEY = import.meta.env.VITE_PODCAST_INDEX_API_KEY || 'UXKCGDSYGY6UIQNRNPJ7';
-// const API_SECRET = import.meta.env.VITE_PODCAST_INDEX_API_SECRET || 'yzJtuQGBpfZp^t5V4vB^5PYg#H8&EX^kLx8EhZuP';
+// const API_KEY = import.meta.env.VITE_PODCAST_INDEX_API_KEY;
+// const API_SECRET = import.meta.env.VITE_PODCAST_INDEX_API_SECRET;
 
 // Note: API credentials are configured via environment variables
 // Always use proxy to avoid CORS issues (both dev and production)
