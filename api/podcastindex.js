@@ -31,8 +31,11 @@ export default async function handler(req, res) {
 
   try {
     // Use environment variables for API credentials
-    const API_KEY = process.env.VITE_PODCAST_INDEX_API_KEY || 'UXKCGDSYGY6UIQNRNPJ7';
-    const API_SECRET = process.env.VITE_PODCAST_INDEX_API_SECRET || 'yzJtuQGBpfZp^t5V4vB^5PYg#H8&EX^kLx8EhZuP';
+    const API_KEY = process.env.VITE_PODCAST_INDEX_API_KEY;
+    const API_SECRET = process.env.VITE_PODCAST_INDEX_API_SECRET;
+    if (!API_KEY || !API_SECRET) {
+      return res.status(500).json({ error: 'Podcast Index credentials are not configured' });
+    }
 
     // Generate authentication headers
     const apiHeaderTime = Math.floor(Date.now() / 1000);
